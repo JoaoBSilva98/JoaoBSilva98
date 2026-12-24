@@ -78,4 +78,4 @@ Também estudo e exploro tecnologias e conceitos relacionados a **Zabbix, ITIL, 
   </a>
 </p>
 
-*"Entender a tecnologia vai muito além de escrever código: é compreender
+*"Entender a tecnologia vai muito além de escrever código: é compreender como cada componente se conecta para construir soluções confiáveis."*
